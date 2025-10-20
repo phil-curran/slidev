@@ -285,3 +285,16 @@ layout: center
 ---
 
 <CountdownTimer />
+
+---
+layout: default
+---
+
+# Links
+
+<p><a href="http://localhost:3030/" target="_blank">public slide show: 👉🏻 http://localhost:3030/</a></p>
+<p><a href="http://localhost:3030/presenter/" target="_blank">presenter mode: 👉🏻  http://localhost:3030/presenter</a></p>
+<p><a href="http://localhost:3030/overview/" target="_blank">public slide show: 👉🏻 http://localhost:3030/</a></p>
+<p><a href="http://localhost:3030/export/" target="_blank">export slides: 👉🏻 http://localhost:3030/export/</a></p>
+<p>remote control: 👉🏻 pass --remote to enable</p>
+<p>hello world!</p>
